@@ -1,0 +1,11 @@
+id,nama,harga,stok,kategori
+1,Buku Tulis,25000,46,Alat Tulis
+2,Pulpen,5000,97,Alat Tulis
+3,Stabilo,12000,38,Alat Tulis
+4,Tempat Pensil,20000,28,Aksesoris
+5,Kalkulator,85000,12,Elektronik
+6,Map Dokumen,8000,59,Perlengkapan
+7,Penggaris,4000,49,Alat Tulis
+8,Spidol,10000,34,Alat Tulis
+9,Sticky Notes,15000,25,Perlengkapan
+10,Flashdisk 32GB,65000,20,Elektronik
